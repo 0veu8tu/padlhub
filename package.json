@@ -1,0 +1,9 @@
+{
+  "name": "padlhub-trial-schedule",
+  "private": true,
+  "workspaces": ["apps/web"],
+  "scripts": {
+    "dev:web": "npm run dev -w @schedule/web",
+    "build": "npm run build -w @schedule/web"
+  }
+}
